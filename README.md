@@ -1,100 +1,176 @@
-::: {align="center"}
-`<img src="assets/profile-banner.svg" alt="Jamil — Full-Stack Developer" width="100%" />`{=html}
 
-### Full-Stack Developer · React · Next.js · Node.js · TypeScript
+---
 
-Building responsive interfaces and practical backend systems.
+<h1 align="center">Jamil</h1>
+<h3 align="center">Full-Stack Developer · React · Next.js · Node.js · TypeScript</h3>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Jamil--coder360-111827?style=for-the-badge&logo=github)](https://github.com/Jamil-coder360)
-[![Email](https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamil595nhj@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/heartless.595)
-:::About
-I'm MD Nahid Hasan Jamil, a Computer Science & Technology diploma
-student and developer focused on building modern web applications. My
-strongest area is frontend development, and I'm actively expanding my
-backend engineering skills.
-- 🎓 Diploma in Engineering --- Computer Science & Technology
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Jamil — Full-Stack Developer" width="100%" />
+</p>
+
+<p align="center">
+  Building responsive interfaces and practical backend systems.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jamil-coder360">
+    <img src="https://img.shields.io/badge/GitHub-Jamil--coder360-111827?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:jamil595nhj@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.facebook.com/heartless.595">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+  </a>
+</p>
+
+---
+
+## About
+
+I'm **MD Nahid Hasan Jamil**, a Computer Science & Technology diploma student and developer focused on building modern web applications. My strongest area is frontend development, and I'm actively expanding my backend engineering skills.
+
+- 🎓 Diploma in Engineering — Computer Science & Technology
 - 💻 Focus: React, Next.js, TypeScript, Node.js and API development
-- 🧩 Interested in authentication, real-time applications and database
-  design
-- 🌱 Currently strengthening backend development, MongoDB and system
-  design
-- 🤝 Open to internships, junior developer opportunities and
-  collaboration
-Technology Stack
-Frontend
+- 🧩 Interested in authentication, real-time applications and database design
+- 🌱 Currently strengthening backend development, MongoDB and system design
+- 🤝 Open to internships, junior developer opportunities and collaboration
+
+---
+
+## Technology Stack
+
+**Frontend**
+
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="Frontend technologies" />{=html}
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="Frontend technologies" />
 </p>
-Backend & Database
+
+**Backend & Database**
+
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,prisma" alt="Backend and database technologies" />{=html}
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,prisma" alt="Backend and database technologies" />
 </p>
-Tools & Deployment
+
+**Tools & Deployment**
+
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Development tools" />{=html}
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Development tools" />
 </p>
-What I Work With
-  Area             Technologies
-  UI development   React, Next.js, Tailwind CSS
-Programming      JavaScript, TypeScript
-State & data     Redux Toolkit, Context API, Axios
-Backend          Node.js, Express.js, REST APIs
-Database & ORM   MongoDB, Prisma
-Authentication   JWT, Firebase Authentication
-Realtime         Socket.IO
-Workflow         Git, GitHub, Vercel
-This list reflects technologies I've worked with or am actively
-learning; it is not a claim of equal production-level expertise in
-every tool.
 
-Selected Work
-  Project                 Description             Links
-  Portfolio               Personal developer      Live
-portfolio               
+---
 
-  Watch Store             Responsive e-commerce   Live
-storefront              
+## What I Work With
 
-  Portfolio (TypeScript)  Portfolio project built Live
-with TypeScript         
-Medove Fashion          Fashion e-commerce      Repository
-project
-GitHub Overview
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jamil-coder360&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=38BDF8&include_all_commits=true" alt="GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Jamil-coder360&hide_border=true&background=0B1220&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />`{=html}
+| Area | Technologies |
+|---|---|
+| UI development | React, Next.js, Tailwind CSS |
+| Programming | JavaScript, TypeScript |
+| State & data | Redux Toolkit, Context API, Axios |
+| Backend | Node.js, Express.js, REST APIs |
+| Database & ORM | MongoDB, Prisma |
+| Authentication | JWT, Firebase Authentication |
+| Realtime | Socket.IO |
+| Workflow | Git, GitHub, Vercel |
 
-`<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jamil-coder360&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1" alt="Most used languages" />`{=html}
-:::Contribution Activity
-::: {align="center"}
-[![Contribution activity
-graph](https://github-readme-activity-graph.vercel.app/graph?username=Jamil-coder360&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=60A5FA&area=true&hide_border=true)](https://github.com/Jamil-coder360)
+> This list reflects technologies I've worked with or am actively learning; it is not a claim of equal production-level expertise in every tool.
 
-`<img width="95%" src="https://ghchart.rshah.org/2563eb/Jamil-coder360" alt="GitHub contribution calendar" />`{=html}
-:::Contribution Snake
-::: {align="center"}
-`<img src="https://raw.githubusercontent.com/Jamil-coder360/Jamil-coder360/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />`{=html}
-:::The snake image is generated by the GitHub Actions workflow in
-.github/workflows/snake.yml. Commit that workflow to the main
-branch and enable GitHub Actions if it is not already enabled.
-Current Learning Goals
+---
+
+## Selected Work
+
+| Project | Description | Links |
+|---|---|---|
+| Portfolio | Personal developer portfolio | [Live](https://github.com/Jamil-coder360) |
+| Watch Store | Responsive e-commerce storefront | [Live](https://github.com/Jamil-coder360) |
+| Portfolio (TypeScript) | Portfolio project built with TypeScript | [Live](https://github.com/Jamil-coder360) |
+| Medove Fashion | Fashion e-commerce project | [Repository](https://github.com/Jamil-coder360) |
+
+> Replace the placeholder links above with your real Live / Repository URLs.
+
+---
+
+## GitHub Overview
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jamil-coder360&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=38BDF8&include_all_commits=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Jamil-coder360&hide_border=true&background=0B1220&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jamil-coder360&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1" alt="Most used languages" />
+</p>
+
+---
+
+## Contribution Activity
+
+<p align="center">
+  <a href="https://github.com/Jamil-coder360">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jamil-coder360&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=60A5FA&area=true&hide_border=true" alt="Contribution activity graph" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://ghchart.rshah.org/2563eb/Jamil-coder360" alt="GitHub contribution calendar" />
+</p>
+
+---
+
+## Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jamil-coder360/Jamil-coder360/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
+</p>
+
+> The snake image is generated by a GitHub Actions workflow at `.github/workflows/snake.yml`. Commit that workflow to the `main` branch and enable GitHub Actions. The file must output to the `output` branch as `github-contribution-grid-snake-dark.svg`.
+
+---
+
+## Current Learning Goals
+
 - Strengthen Node.js and Express.js backend architecture
 - Build reliable REST APIs with validation and authentication
 - Improve MongoDB data modelling and Prisma workflows
 - Develop real-time features with Socket.IO
 - Learn testing, deployment practices and practical system design
-Connect
-- Email: jamil595nhj@gmail.com
-- GitHub: Jamil-coder360
-- Facebook:
-  heartless.595
-- LinkedIn: MD Nahid Hasan
-  Jamil
-::: {align="center"}
-![Profile
-views](https://komarev.com/ghpvc/?username=Jamil-coder360&style=flat-square&color=2563eb)
 
-*Learning continuously. Building thoughtfully. Improving with every
-commit.*
-:::
+---
+
+## Connect
+
+- **Email:** [jamil595nhj@gmail.com](mailto:jamil595nhj@gmail.com)
+- **GitHub:** [Jamil-coder360](https://github.com/Jamil-coder360)
+- **Facebook:** [heartless.595](https://www.facebook.com/heartless.595)
+- **LinkedIn:** [MD Nahid Hasan Jamil](https://www.linkedin.com/)
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Jamil-coder360&style=flat-square&color=2563eb" alt="Profile views" />
+</p>
+
+<p align="center"><i>Learning continuously. Building thoughtfully. Improving with every commit.</i></p>
+
+---
+
+## Why nothing was showing — the exact fixes
+
+| Your broken code | Problem | Fix applied |
+|---|---|---|
+| `::: {align="center"}` … `:::` | **Pandoc fenced divs** — GitHub Markdown does **not** understand this. It shows as literal text or swallows content. | Replaced with `<p align="center"> … </p>` HTML, which GitHub renders. |
+| `` `<img ... />`{=html} `` | Pandoc raw-HTML attribute syntax. GitHub prints the backticks literally. | Removed the backticks and `{=html}` — plain `<img>` tags. |
+| Unclosed `:::` after the banner block | Swallowed the entire **About** section into one div. | All `:::` removed; sections properly separated with `---`. |
+| Tables with no pipes/alignment | Your tables collapsed into plain text because rows lacked `|` separators and the header line. | Rebuilt as real GitHub Markdown tables. |
+| Banner `assets/profile-banner.svg` | Works **only if** the file exists at that exact path in the repo. | Kept path — see checklist below. |
+| Snake SVG | 404s until the Action runs and pushes to the `output` branch. | Instruction note added; harmless if missing. |
+
+## Checklist to make banner + graph + snake actually appear
+
+1. **Banner** — Confirm `assets/profile-banner.svg` is committed at the repo root in an `assets/` folder. If it's named differently, update the `src`. A missing file = broken-image icon, not a red X.
+2. **Stats cards** — `github-readme-stats.vercel.app` sometimes rate-limits. If a card is blank, wait a minute or swap to the mirror `github-readme-stats.shion.dev`.
+3. **Snake** — Add `.github/workflows/snake.yml` (use the official [Platane/snk](https://github.com/Platane/snk) template), set output branch to `output`, enable Actions, then run the workflow once. The `raw.githubusercontent.com/.../output/...svg` URL only resolves after the first successful run.
+4. **LinkedIn** — Replace `https://www.linkedin.com/` with your real profile URL.
+5. **Project links** — Swap the four placeholder `github.com/Jamil-coder360` links for the real Live/Repo URLs.
+
+Paste the block above into `README.md` and commit — banner, all three stat cards, the activity graph, the calendar chart, and the snake will render (snake after step 3).
