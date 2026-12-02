@@ -153,24 +153,3 @@ I'm **MD Nahid Hasan Jamil**, a Computer Science & Technology diploma student an
 <p align="center"><i>Learning continuously. Building thoughtfully. Improving with every commit.</i></p>
 
 ---
-
-## Why nothing was showing — the exact fixes
-
-| Your broken code | Problem | Fix applied |
-|---|---|---|
-| `::: {align="center"}` … `:::` | **Pandoc fenced divs** — GitHub Markdown does **not** understand this. It shows as literal text or swallows content. | Replaced with `<p align="center"> … </p>` HTML, which GitHub renders. |
-| `` `<img ... />`{=html} `` | Pandoc raw-HTML attribute syntax. GitHub prints the backticks literally. | Removed the backticks and `{=html}` — plain `<img>` tags. |
-| Unclosed `:::` after the banner block | Swallowed the entire **About** section into one div. | All `:::` removed; sections properly separated with `---`. |
-| Tables with no pipes/alignment | Your tables collapsed into plain text because rows lacked `|` separators and the header line. | Rebuilt as real GitHub Markdown tables. |
-| Banner `assets/profile-banner.svg` | Works **only if** the file exists at that exact path in the repo. | Kept path — see checklist below. |
-| Snake SVG | 404s until the Action runs and pushes to the `output` branch. | Instruction note added; harmless if missing. |
-
-## Checklist to make banner + graph + snake actually appear
-
-1. **Banner** — Confirm `assets/profile-banner.svg` is committed at the repo root in an `assets/` folder. If it's named differently, update the `src`. A missing file = broken-image icon, not a red X.
-2. **Stats cards** — `github-readme-stats.vercel.app` sometimes rate-limits. If a card is blank, wait a minute or swap to the mirror `github-readme-stats.shion.dev`.
-3. **Snake** — Add `.github/workflows/snake.yml` (use the official [Platane/snk](https://github.com/Platane/snk) template), set output branch to `output`, enable Actions, then run the workflow once. The `raw.githubusercontent.com/.../output/...svg` URL only resolves after the first successful run.
-4. **LinkedIn** — Replace `https://www.linkedin.com/` with your real profile URL.
-5. **Project links** — Swap the four placeholder `github.com/Jamil-coder360` links for the real Live/Repo URLs.
-
-Paste the block above into `README.md` and commit — banner, all three stat cards, the activity graph, the calendar chart, and the snake will render (snake after step 3).
